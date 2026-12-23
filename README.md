@@ -1,0 +1,2 @@
+# Smart-Electricity-Consumption-Monitoring-and-Energy-Management-System
+In educational institutions, students and staff frequently lose personal belongings such as identity cards, mobile phones, wallets, books, notebooks, keys, and other valuable items within college campuses. Currently, the process of reporting lost items and finding their owners is mostly handled through manual announcements, WhatsApp groups.
